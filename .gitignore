@@ -1,0 +1,20 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+*.su
+*.cyclo
+*.a
+
+# Machine-specific IDE settings & debug launches
+.settings/
+*.launch
+*.log
+*.bak
