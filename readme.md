@@ -24,8 +24,7 @@ Register-level data acquisition pipeline on **STM32F103RB** (ARM Cortex-M3) buil
 | `stop` | Sets `TIM3->ARR = 0` to halt sampling |
 
 ## Serial Output
-
-*(Add your PuTTY screenshot here, e.g., `![PuTTY Output](putty_demo.png)`)*
+![serial readings on putty](putty.png)
 
 ## Hardware & Build
 * **MCU:** STM32F103RB (8 MHz HSI)
